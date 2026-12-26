@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dinesh Kumar Chandupatla | Portfolio</title>
+<meta name="description" content="Official portfolio of Dinesh Kumar Chandupatla, B.Tech CSM student interested in web design, Python and technology.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1120;
+  color: #f1f5f9;
+  line-height: 1.7;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: #111c30;
+  padding: 16px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  z-index: 10;
+}
+
+.logo {
+  color: #38bdf8;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+  padding: 65px 8%;
+  flex-wrap: wrap;
+}
+
+.hero img {
+  width: 280px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 25px;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 30px #0ea5e955;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.tag {
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 24px;
+  background: #0284c7;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+section {
+  padding: 65px 9%;
+}
+
+h2 {
+  color: #38bdf8;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: #142137;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #263954;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.skill {
+  background: #142137;
+  padding: 18px;
+  border-radius: 12px;
+  border-left: 4px solid #38bdf8;
+}
+
+.project {
+  background: #142137;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid #263954;
+}
+
+.project h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111c30;
+  color: #94a3b8;
+}
+
+a {
+  overflow-wrap: anywhere;
+}
+
+@media(max-width: 600px) {
+  header {
+    justify-content: center;
+    gap: 12px;
+  }
+  nav {
+    text-align: center;
+  }
+  nav a {
+    margin: 5px;
+    display: inline-block;
+  }
+  .hero {
+    text-align: center;
+  }
+  .hero img {
+    width: 230px;
+    height: 290px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Dinesh Kumar.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <img src="profile.jpg.jpeg" alt="Dinesh Kumar Chandupatla">
+
+  <div class="hero-text">
+    <p class="tag">HELLO, WELCOME TO MY PORTFOLIO</p>
+    <h1>I'm <span>Dinesh Kumar Chandupatla</span></h1>
+    <h3>B.Tech Student | Future Developer</h3>
+    <p>
+      I am a Computer Science and Machine Intelligence student
+      passionate about web designing, Python programming,
+      creativity and exploring new technologies.
+    </p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am a B.Tech student at St. Peter's Engineering College,
+      studying Computer Science and Machine Intelligence (CSM).
+      I enjoy creating websites, learning programming and
+      discovering how technology can solve real-world problems.
+    </p>
+    <p>
+      My goal is to improve my technical knowledge, build
+      meaningful projects and grow as a developer.
+    </p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>Bachelor of Technology (B.Tech)</h3>
+    <p>St. Peter's Engineering College</p>
+    <p>Branch: Computer Science and Machine Intelligence (CSM)</p>
+    <p>Current Year: Second Year</p>
+    <p>Location: Telangana, India</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>My Interests & Skills</h2>
+  <div class="grid">
+    <div class="skill">🌐 HTML & CSS</div>
+    <div class="skill">💻 JavaScript</div>
+    <div class="skill">🐍 Python Programming</div>
+    <div class="skill">🎨 Web Designing</div>
+    <div class="skill">📱 Responsive Websites</div>
+    <div class="skill">🔳 QR Code Generation</div>
+    <div class="skill">🤖 Artificial Intelligence</div>
+    <div class="skill">🔍 Technology Exploration</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="grid">
+
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>
+        A personal website created using HTML and CSS
+        to showcase my education, interests and projects.
+      </p>
+      <p>Technology: HTML, CSS</p>
+    </div>
+
+    <div class="project">
+      <h3>Restaurant Website</h3>
+      <p>
+        A restaurant website concept featuring web design,
+        menu presentation and responsive layouts.
+      </p>
+      <p>Technology: HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="project">
+      <h3>QR Code Generator</h3>
+      <p>
+        A project idea to generate QR codes for website links
+        and make sharing websites easier.
+      </p>
+      <p>Technology: Web Technologies</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="card">
+    <p><strong>Email:</strong>
+      <a href="mailto:dineshkumarchandupatla@gmail.com">
+        dineshkumarchandupatla@gmail.com
+      </a>
+    </p>
+    <p><strong>Location:</strong> Telangana, India</p>
+    <p><strong>GitHub:</strong>
+      <a href="https://github.com/dineshkumarchandupatla" target="_blank" rel="noopener">
+        Visit My GitHub
+      </a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Dinesh Kumar Chandupatla. All Rights Reserved.</p>
+  <p>Designed with passion for technology.</p>
+</footer>
+
+</body>
+</html>
